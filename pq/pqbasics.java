@@ -17,5 +17,9 @@ public class pqbasics {
         // sort based on first element (ascending)
         PriorityQueue<int[]> pq3=new PriorityQueue<>((a,b)->a[0]-b[0]);
         pq3.offer(new int[]{1,2});
+
+        // sort based on second element (descending)
+        PriorityQueue<int[]> pq4=new PriorityQueue<>((a,b)->Integer.compare(b[1],a[1]));
+        pq4.offer(new int[]{1,2});
     }
 }
